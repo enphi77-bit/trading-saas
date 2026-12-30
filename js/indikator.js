@@ -52,4 +52,3 @@ export function rsi(data, period = 14) {
   return out;
 }
 
-const tes_eror = ;
